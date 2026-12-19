@@ -6,7 +6,7 @@
 
 ---
 
-## Key Features
+## 1. Key Features
 
 - **User Authentication:** Register, log in, and securely access your account using JWT authentication.
 - **Create Outings:** Create group outings with a title, city, date, and description.
@@ -22,7 +22,7 @@
 
 ---
 
-## Technology Stack
+## 2. Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -37,7 +37,7 @@
 
 ---
 
-## System Architecture
+## 3. System Architecture
 
 BROKE BUT BOOKED follows a client-server architecture.
 
@@ -48,7 +48,7 @@ BROKE BUT BOOKED follows a client-server architecture.
 
 ---
 
-## Project Structure
+## 4. Project Structure
 
 ```text
 broke-but-booked/
@@ -80,31 +80,13 @@ broke-but-booked/
 │   ├── tests/
 │   └── package.json
 │
-├── screenshots/
-│   └── screenshots/
-│       ├── 01-home.webp
-│       ├── 02-how-it-works.webp
-│       ├── 03-features.webp
-│       ├── 04-register.webp
-│       ├── 05-login.webp
-│       ├── 06-dashboard.webp
-│       ├── 07-my-outings.webp
-│       ├── 08-create-outing.webp
-│       ├── 09-join-outing.webp
-│       ├── 10-budget-setup.webp
-│       ├── 11-budget-preferences.webp
-│       ├── 12-outing-details.webp
-│       ├── 13-voting.webp
-│       ├── 14-ai-plans.webp
-│       ├── 15-expenses.webp
-│       └── 16-settlement.webp
-│
+├── broke-but-booked demo.mp4
 └── README.md
 ```
 
 ---
 
-## Installation and Setup
+## 5. Installation and Setup
 
 ### Prerequisites
 
@@ -112,14 +94,14 @@ broke-but-booked/
 - MongoDB (local installation or MongoDB Atlas)
 - Google Gemini API key
 
-### 1. Clone the Repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/Tanvi-yargattikar/broke-but-booked.git
 cd broke-but-booked
 ```
 
-### 2. Backend Setup
+### Step 2: Backend Setup
 
 ```bash
 cd server
@@ -151,15 +133,11 @@ Start the backend:
 npm run dev
 ```
 
-The backend runs at:
+Backend URL: `http://localhost:5000`
 
-`http://localhost:5000`
+API health check: `http://localhost:5000/api/health`
 
-API health check:
-
-`http://localhost:5000/api/health`
-
-### 3. Frontend Setup
+### Step 3: Frontend Setup
 
 Open a new terminal:
 
@@ -169,13 +147,11 @@ npm install
 npm run dev
 ```
 
-The frontend runs at:
-
-`http://localhost:5173`
+Frontend URL: `http://localhost:5173`
 
 ---
 
-## API Modules
+## 6. API Modules
 
 | Module | Base Route | Functionality |
 |---|---|---|
@@ -190,7 +166,81 @@ Protected routes require a valid JWT authentication token.
 
 ---
 
-## Testing
+## 7. Project Demonstration
+
+Watch the complete demonstration of BROKE BUT BOOKED, showcasing the application's interface, features, and main user workflows.
+
+**[▶ Watch BROKE BUT BOOKED – Project Demo](./broke-but-booked%20demo.mp4)**
+
+The demonstration covers the application's main functionality, including user authentication, outing creation and joining, budget preferences, AI-generated outing plans, group voting, expense tracking, and settlements.
+
+---
+
+## 8. AI Development Experience – Code0
+
+Code0 was used as an AI-assisted development tool during the development of BROKE BUT BOOKED.
+
+It supported the development workflow by helping break down requirements, explore implementation approaches, generate code suggestions, and troubleshoot development issues.
+
+The development process involved:
+
+1. **Requirement Understanding:** Breaking project requirements into smaller development tasks.
+2. **Prompt Engineering:** Providing clear prompts describing the expected functionality.
+3. **Code Generation:** Using Code0 to assist with implementation and code suggestions.
+4. **Code Review and Modification:** Reviewing generated output and adapting it to the existing project structure.
+5. **Testing and Debugging:** Running the application, identifying errors, and verifying implemented functionality.
+
+AI-generated suggestions were treated as development assistance. The resulting code was reviewed, integrated, and tested as part of the project development process.
+
+---
+
+## 9. Specific Tasks Performed Using Code0
+
+The following tasks describe the areas of development where Code0 assistance was used.
+
+### Task 1: Frontend UI Development
+
+- **Objective:** Develop a responsive React interface for a group outing planner.
+- **Prompt:** Assist in building reusable React components and responsive layouts for the application's pages.
+- **Output:** Frontend component and styling suggestions.
+- **My Contribution:** Adapted the components to the project design and connected the interface with the application workflow.
+- **Verification:** Ran the frontend and checked the user interface.
+
+### Task 2: Backend API Development
+
+- **Objective:** Implement backend functionality using Node.js and Express.js.
+- **Prompt:** Assist in creating REST API routes and controllers for authentication and outing management.
+- **Output:** API implementation suggestions and backend code.
+- **My Contribution:** Integrated and adapted the logic to the existing backend structure.
+- **Verification:** Tested API requests and responses.
+
+### Task 3: Database Integration
+
+- **Objective:** Structure and manage application data using MongoDB and Mongoose.
+- **Prompt:** Assist in designing schemas for users, outings, budgets, and expenses.
+- **Output:** Database schema and model suggestions.
+- **My Contribution:** Adapted the models to the application's requirements.
+- **Verification:** Checked database records and operations using MongoDB Compass.
+
+### Task 4: AI-Powered Outing Plan Generation
+
+- **Objective:** Integrate AI-based outing recommendations.
+- **Prompt:** Assist in integrating Google Gemini API to generate outing plans based on group budgets and preferences.
+- **Output:** AI integration and response-handling suggestions.
+- **My Contribution:** Integrated the functionality into the outing-planning workflow.
+- **Verification:** Tested plan generation using outing and budget information.
+
+### Task 5: Debugging and Testing
+
+- **Objective:** Identify and resolve development issues.
+- **Prompt:** Help analyze frontend, backend, and API integration errors and suggest possible fixes.
+- **Output:** Error explanations and debugging suggestions.
+- **My Contribution:** Reviewed and applied relevant fixes.
+- **Verification:** Ran the application and backend tests to check the implementation.
+
+---
+
+## 10. Testing
 
 Backend tests use Jest and Supertest.
 
@@ -202,7 +252,7 @@ npm test
 
 ---
 
-## Future Enhancements
+## 11. Future Enhancements
 
 - Real-time group collaboration and voting.
 - Interactive maps and route suggestions.
