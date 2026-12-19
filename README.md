@@ -2,119 +2,103 @@
 
 ### Big plans. Tiny budgets. Zero excuses.
 
-BROKE BUT BOOKED is a budget-first social outing planner built using the MERN stack. It helps friends plan outings together based on individual budgets, discover AI-generated affordable plans, vote on their favourite option, and manage shared expenses.
-
-Instead of endless group chats and confusing calculations, the platform brings the entire outing-planning process into one place.
+**BROKE BUT BOOKED** is a budget-first group outing planner that helps friends plan trips and outings without exceeding anyone's budget. Members can create or join outings, submit their individual budgets and preferences, receive AI-generated plans, vote on their favourite plan, and manage shared expenses and settlements.
 
 ---
 
-## Project Overview
+## Screenshots
 
-Planning a trip with friends can be difficult when everyone has a different budget and different preferences.
+### 1. Home Page
+![Home Page](screenshots/screenshots/01-home.webp)
 
-BROKE BUT BOOKED solves this problem by allowing each member to privately enter their spending limit. The application uses the group's affordability and preferences to generate outing suggestions, allowing members to vote and finalize a plan together.
+### 2. How It Works
+![How It Works](screenshots/screenshots/02-how-it-works.webp)
+
+### 3. Features
+![Features](screenshots/screenshots/03-features.webp)
+
+### 4. User Registration
+![Register](screenshots/screenshots/04-register.webp)
+
+### 5. Login
+![Login](screenshots/screenshots/05-login.webp)
+
+### 6. Dashboard
+![Dashboard](screenshots/screenshots/06-dashboard.webp)
+
+### 7. My Outings
+![My Outings](screenshots/screenshots/07-my-outings.webp)
+
+### 8. Create Outing
+![Create Outing](screenshots/screenshots/08-create-outing.webp)
+
+### 9. Join Outing
+![Join Outing](screenshots/screenshots/09-join-outing.webp)
+
+### 10. Budget Setup
+![Budget Setup](screenshots/screenshots/10-budget-setup.webp)
+
+### 11. Budget Preferences
+![Budget Preferences](screenshots/screenshots/11-budget-preferences.webp)
+
+### 12. Outing Details
+![Outing Details](screenshots/screenshots/12-outing-details.webp)
+
+### 13. Voting
+![Voting](screenshots/screenshots/13-voting.webp)
+
+### 14. AI-Generated Plans
+![AI Plans](screenshots/screenshots/14-ai-plans.webp)
+
+### 15. Expense Tracking
+![Expenses](screenshots/screenshots/15-expenses.webp)
+
+### 16. Settlement
+![Settlement](screenshots/screenshots/16-settlement.webp)
+
+---
 
 ## Key Features
 
-- **User Authentication:** Secure registration and login using JWT and password hashing.
-- **Outing Creation:** Create outings with a destination, description and date.
-- **Invite Friends:** Share unique invite codes to bring friends into an outing.
-- **Private Budget Preferences:** Each member independently submits their maximum budget and preferences.
-- **AI-Powered Plan Generation:** Generate three budget-friendly outing suggestions using the Gemini API.
-- **Group Voting:** Vote for preferred plans and view the voting leaderboard.
-- **Plan Finalization:** The outing creator can lock the uniquely most-voted plan.
-- **Expense Tracking:** Record group expenses and select members to split each expense.
-- **Settlement Calculation:** Calculate individual contributions, balances and who owes whom.
-- **Password Recovery:** Reset forgotten passwords through email.
+- **User Authentication:** Register, log in, and securely access your account using JWT authentication.
+- **Create Outings:** Create group outings with a title, city, date, and description.
+- **Invite Friends:** Share an invite code so friends can join an outing.
+- **Individual Budgets:** Each member submits their maximum budget and outing preferences.
+- **Group Affordability:** The application considers member budgets when planning an outing.
+- **AI-Powered Planning:** Google Gemini generates three outing plans based on the group's budget, interests, mood, and transport preferences.
+- **Group Voting:** Members vote for their preferred outing plan.
+- **Plan Locking:** The selected plan can be locked for the group.
+- **Expense Tracking:** Add and view shared outing expenses.
+- **Settlement Calculation:** View who owes whom after shared expenses.
+- **Password Reset:** Request password-reset instructions through email.
 
-## Screenshots
-
-### Home Page
-![Home Page](screenshorts/01-home.webp)
-
-### How It Works
-![How It Works](screenshorts/02-how-it-works.webp)
-
-### Features
-![Features](screenshorts/03-features.webp)
-
-### User Registration
-![Register](screenshorts/04-register.webp)
-
-### Login
-![Login](screenshorts/05-login.webp)
-
-### Dashboard
-![Dashboard](screenshorts/06-dashboard.webp)
-
-### My Outings
-![My Outings](screenshorts/07-my-outings.webp)
-
-### Create Outing
-![Create Outing](screenshorts/08-create-outing.webp)
-
-### Join Outing
-![Join Outing](screenshorts/09-join-outing.webp)
-
-### Budget Setup
-![Budget Setup](screenshorts/10-budget-setup.webp)
-
-### Budget Preferences
-![Budget Preferences](screenshorts/11-budget-preferences.webp)
-
-### Outing Details
-![Outing Details](screenshorts/12-outing-details.webp)
-
-### Voting
-![Voting](screenshorts/13-voting.webp)
-
-### AI-Generated Plans
-![AI Plans](screenshorts/14-ai-plans.webp)
-
-### Expense Tracking
-![Expenses](screenshorts/15-expenses.webp)
-
-### Settlement
-![Settlement](screenshorts/16-settlement.webp)
+---
 
 ## Technology Stack
 
-### Frontend
-- React.js
-- Vite
-- Tailwind CSS
-- Axios
-- React Router
-- Framer Motion
-- Lucide React
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, Vite, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | JSON Web Tokens (JWT), bcryptjs |
+| AI Integration | Google Gemini API |
+| API Communication | Axios |
+| Email | Nodemailer |
+| Testing | Jest, Supertest, MongoDB Memory Server |
 
-### Backend
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JWT Authentication
-- bcryptjs
-- Nodemailer
-
-### AI Integration
-- Google Gemini API
-
-### Testing
-- Jest
-- Supertest
-- MongoDB Memory Server
+---
 
 ## System Architecture
 
-The application follows a client-server architecture.
+BROKE BUT BOOKED follows a client-server architecture.
 
-1. The React frontend handles user interactions and displays outing information.
-2. The Express backend exposes REST API endpoints.
-3. MongoDB stores users, outings, budgets, plans and expenses.
-4. JWT middleware protects authenticated routes.
-5. The Gemini API generates budget-friendly outing suggestions.
-6. The settlement service calculates group balances and payment transfers.
+1. **Frontend:** React provides the user interface and communicates with the backend through REST APIs.
+2. **Backend:** Express.js handles authentication, outing management, budgets, plans, expenses, and settlements.
+3. **Database:** MongoDB stores user accounts, outings, budgets, generated plans, and expenses.
+4. **AI Service:** Google Gemini generates outing suggestions based on the group's submitted preferences and budget.
+
+---
 
 ## Project Structure
 
@@ -122,14 +106,17 @@ The application follows a client-server architecture.
 broke-but-booked/
 │
 ├── client/
-│   ├── public/
-│   └── src/
-│       ├── assets/
-│       ├── components/
-│       ├── context/
-│       ├── pages/
-│       ├── services/
-│       └── utils/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── utils/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── index.css
+│   ├── package.json
+│   └── index.html
 │
 ├── server/
 │   ├── src/
@@ -139,31 +126,52 @@ broke-but-booked/
 │   │   ├── models/
 │   │   ├── routes/
 │   │   ├── services/
+│   │   ├── utils/
 │   │   ├── app.js
 │   │   └── server.js
-│   └── tests/
+│   ├── tests/
+│   └── package.json
 │
 ├── screenshots/
-├── .gitignore
+│   └── screenshots/
+│       ├── 01-home.webp
+│       ├── 02-how-it-works.webp
+│       ├── 03-features.webp
+│       ├── 04-register.webp
+│       ├── 05-login.webp
+│       ├── 06-dashboard.webp
+│       ├── 07-my-outings.webp
+│       ├── 08-create-outing.webp
+│       ├── 09-join-outing.webp
+│       ├── 10-budget-setup.webp
+│       ├── 11-budget-preferences.webp
+│       ├── 12-outing-details.webp
+│       ├── 13-voting.webp
+│       ├── 14-ai-plans.webp
+│       ├── 15-expenses.webp
+│       └── 16-settlement.webp
+│
 └── README.md
 ```
+
+---
 
 ## Installation and Setup
 
 ### Prerequisites
 
 - Node.js and npm
-- MongoDB
+- MongoDB (local installation or MongoDB Atlas)
 - Google Gemini API key
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Tanvi-yargattikar/broke-but-booked.git
 cd broke-but-booked
 ```
 
-### 2. Setup the backend
+### 2. Backend Setup
 
 ```bash
 cd server
@@ -175,17 +183,19 @@ Create a `.env` file inside the `server` directory:
 ```env
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/broke-but-booked
-JWT_SECRET=your_secure_secret
+JWT_SECRET=your_secure_jwt_secret
 GEMINI_API_KEY=your_gemini_api_key
+
+CLIENT_URL=http://localhost:5173
 
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=465
-SMTP_USER=your_email
+SMTP_USER=your_email@gmail.com
 SMTP_PASS=your_email_app_password
-EMAIL_FROM=your_email
+EMAIL_FROM=your_email@gmail.com
 ```
 
-Add your own credentials. Never commit your `.env` file.
+Add your own credentials. Do not upload the `.env` file to GitHub.
 
 Start the backend:
 
@@ -193,9 +203,17 @@ Start the backend:
 npm run dev
 ```
 
-### 3. Setup the frontend
+The backend runs at:
 
-Open another terminal:
+`http://localhost:5000`
+
+API health check:
+
+`http://localhost:5000/api/health`
+
+### 3. Frontend Setup
+
+Open a new terminal:
 
 ```bash
 cd client
@@ -203,55 +221,56 @@ npm install
 npm run dev
 ```
 
-Open the local development URL displayed by Vite, usually:
+The frontend runs at:
 
-```text
-http://localhost:5173
-```
-
-The backend runs on:
-
-```text
-http://localhost:5000
-```
-
-## Running Tests
-
-Navigate to the server directory:
-
-```bash
-cd server
-npm test
-```
-
-The backend test suite uses Jest, Supertest and MongoDB Memory Server.
-
-## Application Workflow
-
-1. Register or log in.
-2. Create an outing and share its invite code.
-3. Invite friends to join.
-4. Each member submits their private budget and preferences.
-5. Generate three AI-powered outing plans.
-6. Members vote for their preferred plan.
-7. The creator locks the winning plan.
-8. Add shared expenses.
-9. View individual balances and settlement suggestions.
-
-## Future Improvements
-
-- Real-time group voting updates.
-- Interactive maps and destination recommendations.
-- More detailed expense categories.
-- Payment gateway integration.
-- Deployment and production hosting.
-
-## Author
-
-**Tanvi Yargattikar**
-
-GitHub: [Tanvi-yargattikar](https://github.com/Tanvi-yargattikar)
+`http://localhost:5173`
 
 ---
 
-*BROKE BUT BOOKED — Good times don't need big money.*
+## API Modules
+
+| Module | Base Route | Functionality |
+|---|---|---|
+| Authentication | `/api/auth` | Registration, login, password reset |
+| Outings | `/api/outings` | Create, view, and join outings |
+| Budgets | `/api/budgets` | Submit and update budgets, group affordability |
+| Plans | `/api/plans` | Generate plans, vote, view results, lock a plan |
+| Expenses | `/api/expenses` | Add and retrieve expenses |
+| Settlements | `/api/settlements` | Calculate group settlements |
+
+Protected routes require a valid JWT authentication token.
+
+---
+
+## Testing
+
+Backend tests use Jest and Supertest.
+
+Run the tests from the server directory:
+
+```bash
+npm test
+```
+
+---
+
+## Future Enhancements
+
+- Real-time group collaboration and voting.
+- Interactive maps and route suggestions.
+- Integration with live travel and activity pricing.
+- Notifications for outing updates and group decisions.
+- Enhanced expense-splitting options.
+
+---
+
+## Developer
+
+**Tanvi Yargattikar**
+
+- GitHub: [Tanvi-yargattikar](https://github.com/Tanvi-yargattikar)
+- Project Repository: [BROKE BUT BOOKED](https://github.com/Tanvi-yargattikar/broke-but-booked)
+
+---
+
+*BROKE BUT BOOKED — Make memories, not financial stress.*
