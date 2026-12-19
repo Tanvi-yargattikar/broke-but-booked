@@ -29,37 +29,53 @@ BROKE BUT BOOKED solves this problem by allowing each member to privately enter 
 
 ## Screenshots
 
-### 1. Landing Page
+### Home Page
+![Home Page](screenshorts/01-home.webp)
 
-![Landing Page](screenshots/home.png)
+### How It Works
+![How It Works](screenshorts/02-how-it-works.webp)
 
-### 2. Dashboard
+### Features
+![Features](screenshorts/03-features.webp)
 
-![Dashboard](screenshots/dashboard.png)
+### User Registration
+![Register](screenshorts/04-register.webp)
 
-### 3. Create an Outing
+### Login
+![Login](screenshorts/05-login.webp)
 
-![Create Outing](screenshots/create-outing.png)
+### Dashboard
+![Dashboard](screenshorts/06-dashboard.webp)
 
-### 4. Budget Setup
+### My Outings
+![My Outings](screenshorts/07-my-outings.webp)
 
-![Budget Setup](screenshots/budget-setup.png)
+### Create Outing
+![Create Outing](screenshorts/08-create-outing.webp)
 
-### 5. AI-Generated Plans
+### Join Outing
+![Join Outing](screenshorts/09-join-outing.webp)
 
-![AI Plans](screenshots/ai-plans.png)
+### Budget Setup
+![Budget Setup](screenshorts/10-budget-setup.webp)
 
-### 6. Group Voting
+### Budget Preferences
+![Budget Preferences](screenshorts/11-budget-preferences.webp)
 
-![Voting](screenshots/voting.png)
+### Outing Details
+![Outing Details](screenshorts/12-outing-details.webp)
 
-### 7. Expense Tracking
+### Voting
+![Voting](screenshorts/13-voting.webp)
 
-![Expenses](screenshots/expenses.png)
+### AI-Generated Plans
+![AI Plans](screenshorts/14-ai-plans.webp)
 
-### 8. Expense Settlement
+### Expense Tracking
+![Expenses](screenshorts/15-expenses.webp)
 
-![Settlement](screenshots/settlement.png)
+### Settlement
+![Settlement](screenshorts/16-settlement.webp)
 
 ## Technology Stack
 
