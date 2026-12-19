@@ -170,8 +170,7 @@ Protected routes require a valid JWT authentication token.
 
 Watch the complete demonstration of BROKE BUT BOOKED, showcasing the application's interface, features, and main user workflows.
 
-**[▶ Watch BROKE BUT BOOKED – Project Demo](./broke-but-booked%20demo.mp4)**
-
+**[▶ Watch BROKE BUT BOOKED – Project Demo](https://drive.google.com/drive/folders/19PHODY4FVISL-ZUCVyBY5e6b2fAsCJel?usp=drive_link)**
 The demonstration covers the application's main functionality, including user authentication, outing creation and joining, budget preferences, AI-generated outing plans, group voting, expense tracking, and settlements.
 
 ---
